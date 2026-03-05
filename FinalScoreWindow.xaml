@@ -1,0 +1,36 @@
+﻿<Window x:Class="CS3280Assignment5.FinalScoreWindow" Closing="FinalScoreWindow_Closing" UseLayoutRounding="True" ResizeMode="NoResize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS3280Assignment5"
+        mc:Ignorable="d"
+        Title="FinalScoreWindow" Height="489" Width="816">
+    <Grid>
+        <Label x:Name="lblFinalScoreWinDesign" HorizontalAlignment="Center" VerticalAlignment="Top" Width="800" Height="78">
+            <Label.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFEBBF5F" Offset="1"/>
+                    <GradientStop Color="#FFF1BB5C" Offset="0.497"/>
+                    <GradientStop Color="#FFFFE4BB" Offset="0.033"/>
+                </LinearGradientBrush>
+            </Label.Background>
+        </Label>
+
+        <Button x:Name="btnReturnMainMenu" Content="Return to Main Menu" HorizontalAlignment="Left" Margin="27,23,0,0" VerticalAlignment="Top" Height="34" Width="154" Background="#FF4ECCFF" FontFamily="MV Boli" FontSize="13" Click="btnReturnMainMenu_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Label x:Name="lblFinalScoreTitle" Content="FINAL SCORE" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top" FontFamily="MV Boli" FontSize="30" Width="228" FontWeight="Bold" Background="#FFEE3D3D" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtFinalScoreUserInfo" HorizontalAlignment="Center" Margin="0,108,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="724" Height="39" FontFamily="MV Boli" FontSize="18" Background="#FFDCC3FF" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtFinalScoreDetails" HorizontalAlignment="Center" Margin="0,179,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="724" Height="127" Background="#FFDCC3FF" FontFamily="MV Boli" FontSize="18" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtFinalScoreThanksforPlaying" TextWrapping="Wrap" Text="Thanks for Playing!" Margin="8,374,0,40" FontFamily="MV Boli" FontSize="25" TextAlignment="Center">
+            <TextBox.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFF0BD4D" Offset="1"/>
+                    <GradientStop Color="#FFF4DB8D" Offset="0.012"/>
+                </LinearGradientBrush>
+            </TextBox.Background>
+        </TextBox>
+
+    </Grid>
+</Window>

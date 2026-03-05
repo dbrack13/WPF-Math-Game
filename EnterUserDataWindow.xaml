@@ -1,0 +1,38 @@
+﻿<Window x:Class="CS3280Assignment5.EnterUserDataWindow" UseLayoutRounding="True" ResizeMode="NoResize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS3280Assignment5"
+        mc:Ignorable="d"
+        Title="EnterUserDataWindow" Height="450" Width="800">
+    <Grid Background="#FF807AB4">
+        <Label x:Name="lblEnterUserInfoErrorHandling" Content="" HorizontalAlignment="Left" Margin="7,306,0,0" VerticalAlignment="Top" Width="433" FontWeight="Bold" FontFamily="MV Boli" Height="45" FontSize="14"/>
+        <Label x:Name="lblEnterUserName" Content="Enter Name:" HorizontalAlignment="Left" VerticalAlignment="Top" Height="70" Width="317" FontFamily="MV Boli" FontSize="21" Margin="62,136,0,0"/>
+        <Label x:Name="lblEnterUserAge" Content="Enter Age:" HorizontalAlignment="Left" VerticalAlignment="Top" Height="70" Width="317" FontFamily="MV Boli" FontSize="21" Margin="62,197,0,0"/>
+
+        <Label x:Name="lblEnterUserInfoWin" HorizontalAlignment="Center" VerticalAlignment="Top" Width="800" Height="78">
+            <Label.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFBEF1B5" Offset="0.44"/>
+                    <GradientStop Color="#FF548654" Offset="0.009"/>
+                </LinearGradientBrush>
+            </Label.Background>
+        </Label>
+
+        <Button x:Name="btnReturnMainMenu" Content="Return to Main Menu" HorizontalAlignment="Left" Margin="27,18,0,0" VerticalAlignment="Top" Height="34" Width="154" Background="#FF4ECCFF" FontFamily="MV Boli" FontSize="13" Click="btnReturnMainMenu_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Label x:Name="lblEnterUserInfoTitle" Content=" ENTER USER INFORMATION" HorizontalAlignment="Center" Margin="0,14,0,0" VerticalAlignment="Top" Width="399" FontFamily="MV Boli" FontSize="25" FontWeight="Bold" Background="#FF6A93FF" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnSubmitUserInfo" Content="SUBMIT" HorizontalAlignment="Left" Margin="130,267,0,0" VerticalAlignment="Top" Width="132" Height="38" Background="#FFA6F489" FontFamily="MV Boli" FontSize="17" RenderTransformOrigin="0.629,-0.107" Click="btnSubmitUserInfo_Click" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtEnterUserName" HorizontalAlignment="Left" Margin="207,136,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="138" Height="40" Background="#FFFFEFAF" FontFamily="MV Boli" FontSize="18" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtEnterUserAge" HorizontalAlignment="Left" Margin="207,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="138" Height="39" Background="#FFFFEFAF" FontSize="18" FontFamily="MV Boli" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="lblUserInfoConfirmation" IsReadOnly="True" HorizontalAlignment="Left" Margin="272,273,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="168" Height="26" Background="{x:Null}" FontFamily="MV Boli" FontSize="15" FontWeight="Bold"/>
+        <Label x:Name="lblEnterUserInfoPicture" Content="" HorizontalAlignment="Left" Margin="445,112,0,0" VerticalAlignment="Top" Height="266" Width="310">
+            <Label.Background>
+                <ImageBrush ImageSource="/Images/redhex.jpg"/>
+            </Label.Background>
+        </Label>
+        <Button x:Name="btnEnterUserInfoPlayGame" Content="PLAY" HorizontalAlignment="Left" Margin="118,355,0,0" VerticalAlignment="Top" Height="47" Width="156" Background="#FFFF8B78" FontFamily="MV Boli" FontSize="18" Click="btnEnterUserInfoPlayGame_Click" BorderBrush="Black" BorderThickness="4"/>
+
+    </Grid>
+</Window>

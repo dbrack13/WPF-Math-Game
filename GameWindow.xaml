@@ -1,0 +1,44 @@
+﻿<Window x:Class="CS3280Assignment5.GameWindow" UseLayoutRounding="True" ResizeMode="NoResize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS3280Assignment5"
+        mc:Ignorable="d"
+        Title="GameWindow" Height="489" Width="816">
+    <Grid Background="#FFB6ADF6">
+        <Border BorderBrush="Black" BorderThickness="1" Margin="257,152,434,88" Background="#FFF3BABA"/>
+
+
+        <Label x:Name="lblGameWindowDesign" Content="" HorizontalAlignment="Center" VerticalAlignment="Top" Width="800" Height="79">
+            <Label.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFFAF9B9" Offset="1"/>
+                    <GradientStop Color="#FE7C7C2B" Offset="0.045"/>
+                </LinearGradientBrush>
+            </Label.Background>
+        </Label>
+
+        <Button x:Name="btnReturnMainMenu" Content="Return to Main Menu" HorizontalAlignment="Left" Margin="27,23,0,0" VerticalAlignment="Top" Height="34" Width="150" Background="#FF4ECCFF" FontFamily="MV Boli" FontSize="13" Click="btnReturnMainMenu_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnStartGame" Content="START" HorizontalAlignment="Left" Margin="42,279,0,0" VerticalAlignment="Top" Height="39" Width="170" Background="#FF84E542" FontFamily="MV Boli" FontSize="15" Click="btnStartGame_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnEndGame" Content="END" HorizontalAlignment="Left" Margin="43,346,0,0" VerticalAlignment="Top" Height="39" Width="169" Background="#FFFC310E" FontFamily="MV Boli" FontSize="15" Click="btnEndGame_Click" BorderBrush="Black" BorderThickness="4"/>
+        <TextBlock x:Name="txtTimer" HorizontalAlignment="Left" Margin="587,109,0,0" TextWrapping="Wrap" Text="Timer: 0.00" VerticalAlignment="Top" Height="29" Width="132" FontFamily="MV Boli" FontSize="20"/>
+        <TextBox x:Name="txtGameQuestions" IsReadOnly="True" HorizontalAlignment="Left" Margin="400,88,0,0" TextWrapping="Wrap" Text="Questions:" VerticalAlignment="Top" Width="153" Height="322" FontFamily="MV Boli" FontSize="15" BorderBrush="#FF0022FF" Background="White"/>
+        <Button x:Name="btnSubmitAnswer" Content="SUBMIT ANSWER" HorizontalAlignment="Left" Margin="589,260,0,0" VerticalAlignment="Top" Height="34" Width="138" Background="#FF85F455" FontFamily="MV Boli" FontSize="14" Click="btnSubmitAnswer_Click" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtAnswerResult" HorizontalAlignment="Left" Margin="558,318,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="190" Height="26" Background="{x:Null}" FontFamily="MV Boli" FontSize="16" TextAlignment="Center"/>
+        <Label x:Name="lblInstructions" HorizontalAlignment="Left" Margin="24,88,0,0" VerticalAlignment="Top" FontFamily="Arial" FontSize="12" Width="206" Height="164">
+            <TextBox x:Name="txtInstructions" IsReadOnly="True" TextWrapping="Wrap" Text="How To Play:                       Choose your game type and press start. A timer will begin and you will have to answer 10 math questions, one at a time. After all 10 questions are answered, the game will end and your results will be printed. Good luck!!!" Width="196" Height="156" Background="{x:Null}" FontSize="13"/>
+        </Label>
+        <TextBox x:Name="txtGameWindowTitle" IsReadOnly="True" HorizontalAlignment="Center" Margin="0,8,0,0" TextWrapping="Wrap" Text="MATH GAME" VerticalAlignment="Top" Width="358" Height="64" Background="#FFFC6262" TextAlignment="Center" FontFamily="MV Boli" FontSize="35" FontWeight="Bold" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtMathGameEnterAnswer" KeyDown="txtMathGameEnterAnswer_KeyDown" HorizontalAlignment="Left" Margin="625,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="56" Height="35" FontFamily="MV Boli" FontSize="15" BorderBrush="Black" BorderThickness="4"/>
+        <Label x:Name="lblMathGameEnterAnswerHere" Content="ENTER ANSWER HERE" HorizontalAlignment="Left" Margin="584,166,0,0" VerticalAlignment="Top" Width="148" FontFamily="MV Boli"/>
+        <RadioButton x:Name="rbtnGameTypeAdd" Content="Addition" HorizontalAlignment="Left" Margin="262,205,0,0" VerticalAlignment="Top" FontFamily="MV Boli"/>
+        <RadioButton x:Name="rbtnGameTypeSubtract" Content="Subtraction" HorizontalAlignment="Left" Margin="262,239,0,0" VerticalAlignment="Top" FontFamily="MV Boli"/>
+        <RadioButton x:Name="rbtnGameTypeDivision" Content="Division" HorizontalAlignment="Left" Margin="262,276,0,0" VerticalAlignment="Top" FontFamily="MV Boli"/>
+        <RadioButton x:Name="rbtnGameTypeMultiplication" Content="Multiplication" HorizontalAlignment="Left" Margin="262,309,0,0" VerticalAlignment="Top" FontFamily="MV Boli"/>
+        <TextBlock x:Name="txtbChooseGameType" HorizontalAlignment="Left" Margin="262,155,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="44" FontFamily="MV Boli" FontSize="15" Width="97" TextAlignment="Center" Background="#FFF3CD6B"><Run Text="Choose Your GameType"/><LineBreak/><Run/></TextBlock>
+
+
+    </Grid>
+</Window>

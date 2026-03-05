@@ -1,0 +1,19 @@
+﻿<Window x:Class="CS3280Assignment5.MainWindow" UseLayoutRounding="True" ResizeMode="NoResize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS3280Assignment5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="800">
+    <Grid>
+        <Border BorderBrush="Black" BorderThickness="1" Margin="233,71,233,50" Background="#FF45354B"/>
+
+        <Label x:Name="lblMathGameTitle" Content="MATH GAME" HorizontalAlignment="Center" Height="79" Margin="0,85,0,0" VerticalAlignment="Top" Width="310" FontFamily="MV Boli" FontSize="45" FontWeight="Bold" Foreground="Red" Background="#FF2B222E" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnPlayGame" Content="Play Game" HorizontalAlignment="Center" Margin="0,182,0,0" VerticalAlignment="Top" Height="48" Width="216" Background="#FF4FFF25" FontFamily="MV Boli" FontSize="17" Click="btnPlayGame_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnEnterUserData" Content="Enter User Information" HorizontalAlignment="Center" Margin="0,332,0,0" VerticalAlignment="Top" Height="48" Width="219" Background="#FFFFCC46" FontFamily="MV Boli" FontSize="17" Click="btnEnterUserData_Click" BorderBrush="Black" BorderThickness="4"/>
+        <Button x:Name="btnHighScores" Content="High Scores" HorizontalAlignment="Center" Margin="0,256,0,0" VerticalAlignment="Top" Height="48" Width="218" Background="#FF68FAFF" FontFamily="MV Boli" FontSize="17" Click="btnHighScores_Click" BorderBrush="Black" BorderThickness="4"/>
+        <TextBox x:Name="txtMainMenuErrorHandling" IsReadOnly="True" HorizontalAlignment="Left" Margin="590,347,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="177" Height="87" Background="{x:Null}" FontFamily="MV Boli" FontSize="15" FontWeight="Bold" TextAlignment="Center" IsReadOnlyCaretVisible="True" BorderBrush="{x:Null}"/>
+
+    </Grid>
+</Window>

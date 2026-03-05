@@ -1,0 +1,13 @@
+﻿<Window x:Class="CS3280Assignment5.HighScoresWindow" UseLayoutRounding="True" ResizeMode="NoResize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS3280Assignment5"
+        mc:Ignorable="d"
+        Title="HighScoresWindow" Height="450" Width="800">
+    <Grid Background="#FFB6ADF6">
+        <Button x:Name="btnReturnMainMenu" Content="Return to Main Menu" HorizontalAlignment="Left" Margin="27,23,0,0" VerticalAlignment="Top" Height="34" Width="144" Background="#FF4ECCFF" FontFamily="MV Boli" FontSize="13" Click="btnReturnMainMenu_Click"/>
+
+    </Grid>
+</Window>
